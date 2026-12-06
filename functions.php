@@ -11,6 +11,31 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define( 'PLATA_VERSION', '1.0.0' );
 
+if ( ! defined( 'PLATA_MODULES_PATH' ) ) {
+	define( 'PLATA_MODULES_PATH', trailingslashit( get_template_directory() . '/inc/modules' ) );
+}
+if ( ! defined( 'PLATA_MODULES_URL' ) ) {
+	define( 'PLATA_MODULES_URL', trailingslashit( get_template_directory_uri() . '/inc/modules' ) );
+}
+
+// Bakåtkompatibilitet med modulkod som använder samlingspluginets konstanter.
+if ( ! defined( 'PLATA_MODULES_LOADED' ) ) {
+	define( 'PLATA_MODULES_LOADED', true );
+}
+if ( ! defined( 'TALLBERGGK_PLUGINS_PATH' ) ) {
+	define( 'TALLBERGGK_PLUGINS_PATH', PLATA_MODULES_PATH );
+}
+if ( ! defined( 'TALLBERGGK_PLUGINS_URL' ) ) {
+	define( 'TALLBERGGK_PLUGINS_URL', PLATA_MODULES_URL );
+}
+if ( ! defined( 'TALLBERGGK_PLUGINS_FILE' ) ) {
+	define( 'TALLBERGGK_PLUGINS_FILE', __FILE__ );
+}
+if ( ! defined( 'TALLBERGGK_PLUGINS_VERSION' ) ) {
+	define( 'TALLBERGGK_PLUGINS_VERSION', PLATA_VERSION );
+}
+
+require_once get_template_directory() . '/inc/modules/load.php';
 require_once get_template_directory() . '/inc/theme-settings.php';
 require_once get_template_directory() . '/inc/toc.php';
 require_once get_template_directory() . '/inc/tables.php';

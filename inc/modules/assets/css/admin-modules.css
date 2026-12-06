@@ -1,0 +1,84 @@
+.tallberggk-modules-table {
+	max-width: 720px;
+}
+
+.tallberggk-modules-table .tallberggk-col-toggle {
+	width: 7rem;
+}
+
+.tallberggk-switch {
+	position: relative;
+	display: inline-block;
+	width: 44px;
+	height: 24px;
+	vertical-align: middle;
+	cursor: pointer;
+}
+
+.tallberggk-switch__input {
+	position: absolute;
+	opacity: 0;
+	width: 44px;
+	height: 24px;
+	margin: 0;
+	cursor: pointer;
+	z-index: 1;
+}
+
+.tallberggk-switch__track {
+	position: absolute;
+	inset: 0;
+	border-radius: 999px;
+	background: #c3c4c7;
+	transition: background 0.15s ease;
+}
+
+.tallberggk-switch__track::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+	transition: transform 0.15s ease;
+}
+
+.tallberggk-switch__input:checked + .tallberggk-switch__track {
+	background: #2271b1;
+}
+
+.tallberggk-switch__input:checked + .tallberggk-switch__track::after {
+	transform: translateX(20px);
+}
+
+.tallberggk-switch__input:focus-visible + .tallberggk-switch__track {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.tallberggk-switch__input:disabled {
+	cursor: not-allowed;
+}
+
+.tallberggk-switch--busy .tallberggk-switch__track {
+	opacity: 0.6;
+}
+
+.tallberggk-module-status {
+	display: block;
+	margin-top: 0.35em;
+	font-size: 12px;
+	color: #646970;
+	min-height: 1.2em;
+}
+
+.tallberggk-module-status.is-error {
+	color: #b32d2e;
+}
+
+.tallberggk-module-status.is-ok {
+	color: #008a20;
+}

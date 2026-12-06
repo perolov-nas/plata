@@ -77,7 +77,5 @@
 		<?php endif; ?>
 		<?php do_action( 'plata_header_after_nav' ); ?>
 	</div>
-	<p class="site-header__notice" role="status">
-		<?php esc_html_e( 'Ursäkta röran - vi bygger om', 'plata' ); ?>
-	</p>
+	<?php do_action( 'plata_header_after_content' ); ?>
 </header>
