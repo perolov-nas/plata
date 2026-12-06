@@ -25,6 +25,18 @@
 	}
 }
 
+.site-header__notice {
+	margin: 0;
+	padding: 0.4rem 1rem;
+	text-align: center;
+	font-weight: 700;
+	font-size: var(--font-size-sm);
+	line-height: var(--line-height-body);
+	color: var(--color-text);
+	background: var(--color-surface);
+	border-block-start: 1px solid var(--color-border);
+}
+
 .site-branding {
 	display: inline-flex;
 	align-items: center;
